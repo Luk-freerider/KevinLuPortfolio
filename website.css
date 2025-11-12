@@ -1,0 +1,99 @@
+
+/* style.css */
+
+/* General */
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  background: linear-gradient(rgba(13, 27, 42, 0.9), rgba(13, 27, 42, 0.9)), url('header-bg.jpg') no-repeat center center/cover;
+  color: #fff;
+  padding: 120px 0;
+  text-align: center;
+}
+header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+header p {
+  font-size: 1.25rem;
+  margin-top: 10px;
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 600;
+  font-size: 2rem;
+  position: relative;
+}
+.section-title::after {
+  content: '';
+  width: 60px;
+  height: 3px;
+  background: #0d6efd;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* Cards */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Photography */
+#photography img {
+  transition: transform 0.3s ease;
+}
+#photography img:hover {
+  transform: scale(1.05);
+}
+
+/* Social Icons */
+.social-icons a {
+  color: #0d1b2a;
+  font-size: 1.6rem;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: #0d6efd;
+}
+
+/* Footer */
+footer {
+  background: #0d1b2a;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+/* Fade-in effect */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.appear {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+portfolio/
+│── index.html       
+│── style.css        
+│── script.js        
+│── kevinlu_portrait.jpg      
